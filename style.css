@@ -1,0 +1,158 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff8ee;
+}
+
+/* Side bar on left */
+.sidebar {
+    width: 220px;
+    height: 100%;
+    background-color: #2b1d16;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    color: #ff6600;
+    margin-bottom: 30px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 5px;
+    font-size: 18px;
+}
+
+/* Hover 1: sidebar links */
+.sidebar a:hover {
+    background-color: #ff6600;
+}
+
+/* Contact Us Dropdown */
+.dropdown {
+    margin-top: 15px;
+}
+
+.dropbtn {
+    background-color: #ff6600;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border: none;
+    width: 100%;
+    text-align: left;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    background-color: #443127;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.dropdown-content p {
+    margin: 8px 0;
+}
+
+/* Hover 2: show dropdown on hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Main content pushed to right of sidebar */
+.main {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+.banner {
+    background-color: #ffe0c2;
+    padding: 50px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.banner h1 {
+    font-size: 40px;
+    color: #cc5200;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ff6600;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hover 3: main buttons */
+.btn:hover {
+    background-color: #cc5200;
+}
+
+.menu-section {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.food-box {
+    display: inline-block;
+    width: 220px;
+    background-color: white;
+    border: 1px solid #ddd;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Hover 4: food card border change */
+.food-box:hover {
+    border: 2px solid #ff6600;
+}
+
+.food-box img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.order-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.order-section {
+    background-color: #ffe0c2;
+    padding: 30px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+input, select, textarea {
+    width: 300px;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+.footer {
+    background-color: #2b1d16;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
